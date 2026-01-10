@@ -1,0 +1,28 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# PHP files
+*.php text eol=lf
+
+# Blade templates
+*.blade.php text eol=lf
+
+# Shell scripts
+*.sh text eol=lf
+bin/larafony text eol=lf
+
+# Config files
+*.json text eol=lf
+*.xml text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.env text eol=lf
+*.env.example text eol=lf
+
+# Documentation
+*.md text eol=lf
+
+# Export ignore (excluded from composer create-project / releases)
+/.github            export-ignore
+/.gitattributes     export-ignore
+/.gitignore         export-ignore
