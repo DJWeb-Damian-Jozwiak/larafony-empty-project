@@ -94,7 +94,7 @@ DB_PASSWORD=
 
 ## Requirements
 
-- PHP 8.5 or higher
+- PHP 8.6 or higher
 - Composer
 
 ## What's Next?
@@ -122,7 +122,7 @@ Try it free at [record-it.eu](https://record-it.eu) | PL: [nagraj-to.pl](https:/
 
 Interested in **how Larafony is built step by step?**
 
-Check out my full PHP 8.5 course, where I explain everything from architecture to implementation — no magic, just clean code.
+Check out my full PHP 8.6 course, where I explain everything from architecture to implementation — no magic, just clean code.
 
 👉 Get it now at [masterphp.eu](https://masterphp.eu)
 

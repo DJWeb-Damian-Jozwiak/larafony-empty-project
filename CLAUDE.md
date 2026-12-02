@@ -4,12 +4,12 @@ This file provides guidance to Claude Code when working with this Larafony appli
 
 ## Project Overview
 
-This is a **Larafony** application - a modern PHP 8.5 framework combining Laravel's developer experience with Symfony's robustness and PSR standards.
+This is a **Larafony** application - a modern PHP 8.6 framework combining Laravel's developer experience with Symfony's robustness and PSR standards.
 
 **Key principles:**
 - PSR-first (PSR-7, PSR-11, PSR-15, PSR-3, PSR-14)
 - Attribute-based configuration (no YAML/XML)
-- PHP 8.5 features (property hooks, pipe operator, asymmetric visibility)
+- PHP 8.6 features (property hooks, pipe operator, asymmetric visibility)
 - Minimal dependencies
 
 ## Project Structure
@@ -259,7 +259,7 @@ $post = new Post()->fill(['title' => 'Hello', 'content' => 'World'])->save();
 // Query
 $posts = Post::query()
     ->where('user_id', '=', 1)
-    ->orderBy('created_at', 'DESC')
+    ->orderBy('created_at', \SortDirection::Descending)
     ->get();
 
 // With relationships
@@ -428,7 +428,7 @@ return new class extends Migration
 php bin/larafony migrate
 ```
 
-## PHP 8.5 Features Used
+## PHP 8.6 Features Used
 
 ### Property Hooks
 ```php

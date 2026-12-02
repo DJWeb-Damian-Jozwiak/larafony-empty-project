@@ -5,7 +5,7 @@
             Larafony
         </h1>
         <p style="color: #64748b; font-size: 1.1rem;">
-            Modern PHP 8.5 Framework
+            Modern PHP 8.6 Framework
         </p>
     </div>
 
@@ -72,7 +72,7 @@ public function hello(): ResponseInterface
 
     <div style="text-align: center; padding-top: 20px; border-top: 1px solid #e2e8f0;">
         <p style="color: #94a3b8; font-size: 0.9rem;">
-            Built with Larafony Framework &bull; PHP 8.5
+            Built with Larafony Framework &bull; PHP 8.6
         </p>
         <p style="margin-top: 10px;">
             <a href="https://larafony.com" style="color: #667eea; text-decoration: none;">Documentation</a>
